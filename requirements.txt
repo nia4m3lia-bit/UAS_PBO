@@ -1,0 +1,2 @@
+# Tidak memerlukan paket eksternal.
+# Tkinter dan sqlite3 merupakan bagian dari distribusi Python standar.
